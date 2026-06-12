@@ -1,0 +1,32 @@
+📈 Skills Inventory
+
+Create a simple note:
+Excel
+✔ Pivot Tables
+✔ Charts
+✔ KPI Analysis
+✔ Dashboards
+
+SQL
+
+✔ SELECT
+✔ WHERE
+✔ ORDER BY
+✔ GROUP BY
+✔ Aggregations
+✔ JOIN Basics
+
+Power BI
+
+✔ Data Loading
+✔ Relationships
+✔ KPI Cards
+✔ Interactive Slicers
+✔ Dashboard Design
+
+Business Analysis
+
+✔ Descriptive Analysis
+✔ Diagnostic Analysis
+✔ Executive Findings
+✔ Recommendations
