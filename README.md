@@ -38,7 +38,8 @@ The dashboard tracks safety performance, contractor activity, workforce statisti
 
 ## Dashboard Preview
 
-(Add dashboard screenshot below)
+<img width="763" height="442" alt="image" src="https://github.com/user-attachments/assets/ffd00a02-1e25-4f7d-9d1a-78f3aa963995" />
+
 
 ---
 
